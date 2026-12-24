@@ -1,1 +1,1 @@
-login_check = off
+login_check = on
